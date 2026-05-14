@@ -62,9 +62,9 @@ export const DockItemList = GObject.registerClass(
             {
               index: -1,
               name: 'More...',
-              exec: `${file_explorer} ${f.folder}`,
+              path: f.folder,
               icon: target._icon.icon_name,
-              type: 'exec',
+              type: 'more',
             },
             ...files,
           ];
